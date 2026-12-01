@@ -1,6 +1,6 @@
 ### Hello there! 👋
 
-- 🧙‍♂️ Principal Backend Engineer at [Appcues](https://github.com/appcues)
+- 🧙‍♂️ Principal Backend Engineer at [Protera Health](https://github.com/Protera-Health)
 - 💬 Ask me about Elixir! 
 - 📫 How to reach me: email andyleclair at gmail dot com
 - 😄 Pronouns: he/him
